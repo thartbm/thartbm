@@ -1,7 +1,7 @@
 ## Marius 't Hart
 
 Hi there 👋
-I'm a researcher working on understanding human visual perception and sensorimotor learning. I currently work at York University in two labs, and I got my PhD in Germany.
+I'm a researcher working on understanding human visual perception and sensorimotor learning. I currently work at York University in the [SensoriMotor Control Lab](https://deniseh.lab.yorku.ca), and I got my PhD in Germany.
 
 ### 🔗 Find me online
 
